@@ -1,0 +1,1 @@
+![Mind map](https://user-images.githubusercontent.com/11492167/80912153-b5c2f700-8d43-11ea-927b-d18b218ca453.png)
